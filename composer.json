@@ -1,8 +1,8 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "azriel121212/nexhelp",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
+    "description": "Aplikasi web untuk mempertemukan pemilik tugas dengan pekerja.",
     "keywords": ["laravel", "framework"],
     "license": "MIT",
     "require": {

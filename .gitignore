@@ -25,3 +25,21 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Lingkungan, rahasia, dan database lokal
+.env.*
+!.env.example
+vercel-env*.txt
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.db
+/postgres
+
+# Skrip debug dan utilitas sekali pakai di root
+/add_ban.php
+/add_col.php
+/set_admin.php
+/test_dash.php
+/test_tinker.php
+/testdb.php

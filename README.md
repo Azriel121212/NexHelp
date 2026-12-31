@@ -61,7 +61,3 @@ Aplikasi memakai Laravel 13, PHP 8.3, Tailwind CSS 4, dan Vite 8.
 - `database/migrations`: skema basis data.
 - `resources/views`: tampilan Blade.
 - `routes/web.php`: seluruh rute web.
-
-## Pengujian
-
-Perintah `php artisan test` tersedia dari PHPUnit 12. Direktori `tests/` belum ada di repositori ini, sehingga perintah tersebut belum menjalankan berkas uji.

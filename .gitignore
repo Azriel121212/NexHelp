@@ -35,3 +35,11 @@ vercel-env*.txt
 *.sqlite-journal
 *.db
 /postgres
+
+# Skrip debug dan utilitas sekali pakai di root
+/add_ban.php
+/add_col.php
+/set_admin.php
+/test_dash.php
+/test_tinker.php
+/testdb.php
